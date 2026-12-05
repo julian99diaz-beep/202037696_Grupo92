@@ -1,15 +1,31 @@
-jhojan_oyuela
-# 202037696_Grupo92
-Proyecto colaborativo de la Tarea 5 del curso Lenguajes Interpretados de la UNAD. Integración, optimización, estandarización y documentación de módulos de software desarrollados durante el curso.
+# 202037696_Grupo92 - Tarea 5 Lenguajes Interpretados
 
-## Contenido
+Proyecto colaborativo de la Tarea 5 del curso Lenguajes Interpretados
+de la UNAD. Integración, optimización, estandarización y documentación
+de módulos de software desarrollados durante el curso.
+
+## Integrantes y roles
+
+| Integrante | Usuario GitHub | Rol |
+|---|---|---|
+| Julian Diaz | julian99diaz-beep | Líder de Integración |
+| Jhojan Fernando Oyuela Rincón | JhojanOyuela | Auditor PEP 8 |
+| Luis Daniel Alarcón Cañizalez | luisdanielalarconcanizales7-prog | Redactor Técnico |
+| Liseth Tatiana Sánchez Álvarez | liseth-sanchez | Revisor de Calidad |
+
+## Estructura
 
 | Archivo | Descripción |
 |---|---|
-| `tarea_2_control_temperatura_autoclave_alimentos.py` | Control de temperatura de una autoclave (sensor MAX31855) |
-| `tarea_3_diccionario.py` | Consulta de registros del sensor BME680 mediante diccionarios |
+| `scripts_control/escenario_1_control_temperatura.py` | Control de temperatura de una autoclave (sensor MAX31855) |
+| `scripts_control/escenario_2_presion_gas.py` | Dosificación de presión en una red de gas natural |
+| `diccionarios/escenario_1_bme680.py` | Consulta de registros del sensor BME680 mediante diccionarios |
+| `diccionarios/escenario_4_sdm630.py` | Consulta de registros del analizador Eastron SDM630 |
 | `pyproject.toml` | Reglas de estilo PEP 8 para la revisión con Ruff |
 | `requirements-dev.txt` | Herramientas de desarrollo (Ruff) |
+
+- `scripts_control/`: scripts de control (Tarea 2)
+- `diccionarios/`: diccionarios de datos (Tarea 3)
 
 ## Requisitos
 
@@ -21,14 +37,26 @@ Los scripts no necesitan librerías externas.
 ## Ejecución
 
 ```bash
-python tarea_2_control_temperatura_autoclave_alimentos.py
-python tarea_3_diccionario.py
+python scripts_control/escenario_1_control_temperatura.py
+python scripts_control/escenario_2_presion_gas.py
+python diccionarios/escenario_1_bme680.py
+python diccionarios/escenario_4_sdm630.py
 ```
 
-## Revisión de estilo PEP 8
+## Estándar de código
 
-Reglas del proyecto: 4 espacios de indentación, nombres en `snake_case`
-y líneas de máximo 79 caracteres.
+PEP 8: 4 espacios de indentación, `snake_case` y líneas de máximo
+79 caracteres.
+
+Convenciones del proyecto:
+
+- Identificadores (variables, funciones, constantes y claves de
+  diccionarios) en inglés.
+- Comentarios, docstrings y mensajes al usuario en español, con tildes.
+- Sin código suelto: cada script define sus funciones y las ejecuta
+  desde `main()`, protegido con `if __name__ == "__main__":`.
+
+## Revisión de estilo PEP 8
 
 Instalar la herramienta de revisión:
 
@@ -63,28 +91,5 @@ comentarios o textos deben corregirse manualmente.
 1. Clonar el repositorio.
 2. Crear una rama propia: `git checkout -b nombre_apellido`.
 3. Hacer commits con mensajes claros: `git add .` y `git commit -m "..."`.
-4. Subir la rama: `git push -u origin
-
-# 202037696_Grupo92 - Tarea 5 Lenguajes Interpretados
-
-Proyecto colaborativo de la Tarea 5 del curso Lenguajes
-Interpretados de la UNAD. Integración, optimización,
-estandarización y documentación de módulos de software
-desarrollados durante el curso.
-
-## Integrantes y roles
-| Integrante | Usuario GitHub | Rol |
-|---|---|---|
-| Julian Diaz | julian99diaz-beep | Líder de Integración |
-| Jhojan Fernando Oyuela Rincón | JhojanOyuela | Auditor PEP 8 |
-| Luis Daniel Alarcón Cañizalez | luisdanielalarconcanizales7-prog | Redactor Técnico |
-| Liseth Tatiana Sánchez Álvarez | liseth-sanchez | Revisor de Calidad |
-
-## Estructura
-- `scripts_control/`: scripts de control (Tarea 2)
-- `diccionarios/`: diccionarios de datos (Tarea 3)
-
-## Estándar de código
-PEP 8: 4 espacios de indentación, snake_case y líneas de
-máximo 79 caracteres.
-main
+4. Subir la rama: `git push -u origin nombre_apellido`.
+5. Abrir un Pull Request hacia `main`.
