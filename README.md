@@ -1,3 +1,4 @@
+jhojan_oyuela
 # 202037696_Grupo92
 Proyecto colaborativo de la Tarea 5 del curso Lenguajes Interpretados de la UNAD. Integración, optimización, estandarización y documentación de módulos de software desarrollados durante el curso.
 
@@ -63,3 +64,27 @@ comentarios o textos deben corregirse manualmente.
 2. Crear una rama propia: `git checkout -b nombre_apellido`.
 3. Hacer commits con mensajes claros: `git add .` y `git commit -m "..."`.
 4. Subir la rama: `git push -u origin
+
+# 202037696_Grupo92 - Tarea 5 Lenguajes Interpretados
+
+Proyecto colaborativo de la Tarea 5 del curso Lenguajes
+Interpretados de la UNAD. Integración, optimización,
+estandarización y documentación de módulos de software
+desarrollados durante el curso.
+
+## Integrantes y roles
+| Integrante | Usuario GitHub | Rol |
+|---|---|---|
+| Julian Diaz | julian99diaz-beep | Líder de Integración |
+| Jhojan Fernando Oyuela Rincón | JhojanOyuela | Auditor PEP 8 |
+| Luis Daniel Alarcón Cañizalez | luisdanielalarconcanizales7-prog | Redactor Técnico |
+| Liseth Tatiana Sánchez Álvarez | liseth-sanchez | Revisor de Calidad |
+
+## Estructura
+- `scripts_control/`: scripts de control (Tarea 2)
+- `diccionarios/`: diccionarios de datos (Tarea 3)
+
+## Estándar de código
+PEP 8: 4 espacios de indentación, snake_case y líneas de
+máximo 79 caracteres.
+main
