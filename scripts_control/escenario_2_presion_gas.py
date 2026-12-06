@@ -1,22 +1,32 @@
-# ESCENARIO 2: Dosificacion de Presion en Red de Gas Natural
+# ============================================================
+# ESCENARIO 2: Dosificación de Presión en Red de Gas Natural
+# Código auditado y corregido — Tarea 2, Lenguajes Interpretados
+# ============================================================
 
-presion = 1.0
 
-for lectura in range(10):
-    print(f"\nLectura {lectura + 1}: {presion:.1f} bar")
+def main():
+    """Simula las lecturas de presión de la red de gas natural."""
+    pressure = 1.0
 
-    if presion >= 6.0:
-        print("CRITICO: Ruptura inminente. Abortar.")
-        break
+    for reading in range(10):
+        print(f"\nLectura {reading + 1}: {pressure:.1f} bar")
 
-    elif presion < 2.0:
-        print("Accion: Inyectando presión a la red")
-        presion += 0.5
+        if pressure >= 6.0:
+            print("CRÍTICO: Ruptura inminente. Abortar.")
+            break
 
-    elif presion >= 2.0 and presion <= 4.5:
-        print("Accion: Flujo nominal estabilizado")
-        presion += 0.1
+        elif pressure < 2.0:
+            print("Acción: Inyectando presión a la red")
+            pressure += 0.5
 
-    else:
-        print("Accion: Purga de emergencia abierta")
-        presion -= 0.8
+        elif pressure >= 2.0 and pressure <= 4.5:
+            print("Acción: Flujo nominal estabilizado")
+            pressure += 0.1
+
+        else:
+            print("Acción: Purga de emergencia abierta")
+            pressure -= 0.8
+
+
+if __name__ == "__main__":
+    main()
